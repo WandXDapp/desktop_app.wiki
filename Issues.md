@@ -1,0 +1,8 @@
+<h1 align="center">Issues</h1>
+
+1. Sometimes a token contract while trading (during basket creation) gives a contract-revert, resulting in a failed transaction. Current implementation perceives this as a successful transaction, and the token is NOT included in the basket.
+2. Even after applying many fixes, still sometimes, 'connection not open on send()' error pops up in the server due to some irregularities in the websocket connection to infura. As a result basket contract address does not get updated in the database, and the basket creation gets halted forever. Refreshing the server is a temporary fix.
+3. During the basket-creation flow, the user is advised not to make any transactions with the address they created the basket (until basket gets published). But if they do, the basket-creation process will be halted. As of now, the only option with the user is to create another basket.
+4. If the user 5 ABC tokens, out of which he has pledged 3 tokens for a basket. Now if he spends 4 ABCs elsewhere, he's left with only 1 ABC, and the server code expects 3 ABCs. Hence the txn will fail, and the basket-creation will be halted. The only way out is to create another basket with apt number of tokens in wallet.
+5. Sometimes Bancor, Kyber, Uniswap APIs throw error for particular tokens at particular points of time, due to which the trade cannot be completed. These need to be handled.
+6. Handling the case for insufficient balance in user's wallet, to be able to create a basket.
