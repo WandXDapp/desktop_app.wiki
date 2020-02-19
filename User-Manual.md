@@ -1,7 +1,7 @@
 # User Manual
 
-## Trade Aggregator
+## [Trading Aggregator](https://github.com/WandXDapp/desktop_app/wiki/Trading-Manual)
 
-## Staking
+## [Staking](https://github.com/WandXDapp/desktop_app/wiki/Staking-Manual)
 
-## Baskets
+## [Baskets](https://github.com/WandXDapp/desktop_app/wiki/Baskets-Manual)
