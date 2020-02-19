@@ -1,5 +1,5 @@
-## Features
+## [Features](https://github.com/WandXDapp/desktop_app/wiki/Features)
 
-## User Manual
+## [User Manual](https://github.com/WandXDapp/desktop_app/wiki/User-Manual)
 
-## Issues
+## [Issues](https://github.com/WandXDapp/desktop_app/wiki/Issues)
