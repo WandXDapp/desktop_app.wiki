@@ -1,7 +1,9 @@
 # User Manual
 
-## [Trading Manual](https://github.com/WandXDapp/desktop_app/wiki/Trading-Manual)
+ - ## [Creating Wallet](https://github.com/WandXDapp/desktop_app/wiki/Create-Wallet)
 
-## [Staking Manual](https://github.com/WandXDapp/desktop_app/wiki/Staking-Manual)
+ - ## [Trading Manual](https://github.com/WandXDapp/desktop_app/wiki/Trading-Manual)
 
-## [Baskets Manual](https://github.com/WandXDapp/desktop_app/wiki/Baskets-Manual)
+ - ## [Staking Manual](https://github.com/WandXDapp/desktop_app/wiki/Staking-Manual)
+
+ - ## [Baskets Manual](https://github.com/WandXDapp/desktop_app/wiki/Baskets-Manual)
