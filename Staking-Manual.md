@@ -1,5 +1,5 @@
 # Staking on WandX
-* ### [Livepeer Tokens (LPT)](https://github.com/WandXDapp/desktop_app/wiki/Staking-Manual/_edit#staking-livepeer-tokens-lpt)
+* ### [Livepeer Tokens (LPT)](https://github.com/WandXDapp/desktop_app/wiki/Staking-Manual#staking-livepeer-tokens-lpt)
 * ### [Tezos Tokens (XTZ)](https://github.com/WandXDapp/desktop_app/wiki/Create-Wallet/_edit#creating-a-tezos-wallet-address)
 
 ## Staking Livepeer Tokens (LPT)
