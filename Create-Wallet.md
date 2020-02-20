@@ -1,6 +1,6 @@
 # Create Wallet
-* ### Ethereum (ETH) wallet
-* ### Tezos (XTZ) wallet
+* ### [Ethereum (ETH) wallet](https://github.com/WandXDapp/desktop_app/wiki/Create-Wallet/_edit#creating-an-ethereum-wallet-address)
+* ### [Tezos (XTZ) wallet](https://github.com/WandXDapp/desktop_app/wiki/Create-Wallet/_edit#creating-a-tezos-wallet-address)
 
 ## Creating an Ethereum wallet (address)
 
