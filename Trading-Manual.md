@@ -12,5 +12,26 @@
 
 If you do not see the popup for your selected address at the top, choose another address to find the popup. Now select the address you will, from here.
 
-3. Under 'Select Token and its Amount to Sell' section, click on the dropdown under 'Enter Token', to find an exhaustive list of tokens you can sell. To
+3. You can see the amount of mainnet ETH you have in your wallet at the top-right corner. Under 'Select Token and its Amount to Sell' section, click on the dropdown under 'Enter Token', to find an exhaustive list of tokens you can sell. Select the token you wish to sell, and enter its amount in the adjacent 'Enter Amount' field.
+
+![image](https://user-images.githubusercontent.com/22425782/74915672-a5f57100-53ea-11ea-9a83-bdd8177fa3d8.png)
+
+4. Now, in 'Select Token To Buy' section, click on the dropdown under 'Enter Token', to choose the token you wish to buy.
+
+![image](https://user-images.githubusercontent.com/22425782/74916168-64b19100-53eb-11ea-9fa7-073b2495039e.png)
+
+5. Click on 'Check Trade Rates' to get the list of the quantities of the token you want to buy, in Bancor, Kyber and Uniswap exchanges, for the specified amount of the token you chose to sell.
+
+![image](https://user-images.githubusercontent.com/22425782/74916726-5dd74e00-53ec-11ea-8c60-cfba9f9378cb.png)
+
+6. Now, clicking on 'Prepare Trade' will give you the exchange that provides the highest quantity of the token you wish to buy, for the selling amount of the other token, you specified earlier.
+
+![image](https://user-images.githubusercontent.com/22425782/74917097-fff73600-53ec-11ea-94aa-f7125f3cf3fb.png)
+
+7. Then, clicking on 'Buy Best Rate' will finally transfer the highest quantity of the token you wished to buy, into your wallet, consuming the selling amount of the token you chose to sell, from your wallet. You can verify the amount of your bought token by choosing it under the dropdown in 'Select Token and its Amount to Sell', and checking its balance on the top-right corner of the screen.
+
+![image](https://user-images.githubusercontent.com/22425782/74917995-747ea480-53ee-11ea-8c27-eeeffd0e4d31.png)
+
+
+
 
