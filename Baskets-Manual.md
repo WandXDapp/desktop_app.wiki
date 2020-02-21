@@ -56,7 +56,7 @@ As you can see above, I have 2 offers for DICE, and 1 offer for HOT. Now click o
 
 Now click on 'Confirm Best Trade', to get your tokens bought, and basket creation process initiated. <br />
 
-7. Now, if you, in a span of about 1 min, close the Desktop App after clicking the 'Create Basket with Trade' or 'Create Basket' button, when you come back to the app, yo
+7. Now, in a span of about 1 min, if you close the Desktop App after clicking the 'Create Basket with Trade' or 'Create Basket' button, when you come back to the app, you will see under the 'My Token Baskets' tab's 'Pending' section, your basket has been listed, with its status as 'Pending'. For technical reasons, your basket ceation process had to be paused. You can easily resume the creation process by clicking on the 'Resume' button. Now again if you close the d-app anytime from 
 
 
 
