@@ -1,5 +1,5 @@
 # Staking on WandX
-* ### [Tezos Tokens (XTZ)](https://github.com/WandXDapp/desktop_app/wiki/Staking-Manual/_edit#staking-tezos-xtz-tokens)
+* ### [Tezos Tokens (XTZ)](https://github.com/WandXDapp/desktop_app/wiki/Staking-Manual#staking-tezos-xtz-tokens)
 * ### [Livepeer Tokens (LPT)](https://github.com/WandXDapp/desktop_app/wiki/Staking-Manual#staking-livepeer-tokens-lpt)
 
 
