@@ -1,14 +1,68 @@
 # Staking on WandX
+* ### [Tezos Tokens (XTZ)](https://github.com/WandXDapp/desktop_app/wiki/Staking-Manual/_edit#staking-tezos-xtz-tokens)
 * ### [Livepeer Tokens (LPT)](https://github.com/WandXDapp/desktop_app/wiki/Staking-Manual#staking-livepeer-tokens-lpt)
-* ### [Tezos Tokens (XTZ)](https://github.com/WandXDapp/desktop_app/wiki/Create-Wallet/_edit#creating-a-tezos-wallet-address)
 
 
 ## Staking Tezos (XTZ) Tokens
+0. After opening the desktop app, make sure you have created/imported a Tezos wallet. If not, have a look [here](https://github.com/WandXDapp/desktop_app/wiki/Create-Wallet#creating-a-tezos-wallet-address). 
 
+1. Now click on the logo with 3 small horizontal lines, on the upper-left side of the screen, to find the 'Staking' section at the second last. Head over to it.
 
+![image](https://user-images.githubusercontent.com/22425782/74903801-12af4200-53d0-11ea-8945-3ffe0eca19e9.png)
+
+2. Click on 'Tezos tab. If you haven't logged in already, you'll be either prompted to select 'TEZOS' as exchange/blockchain, and an address at the top and then a popup, or you'll directly receive a popup, in which you can select 'TEZOS' as exchange and the address of your choice. Then enter the address' password and click on 'Use Wallet'.
+
+![image](https://user-images.githubusercontent.com/22425782/75008694-bbc46e00-549e-11ea-8666-efe17a0ebfd7.png)
+
+3. You'll see your delegation dashboard, where you can see your address and the amount of XTZ in it:
+
+![image](https://user-images.githubusercontent.com/22425782/75009275-4e194180-54a0-11ea-9a0e-dd98cf627eb0.png)
+
+4. Now, for staking/delegating, click on the blue coloured 'Delegates' button in the 'Set Delegation' section.
+
+![image](https://user-images.githubusercontent.com/22425782/75009384-8e78bf80-54a0-11ea-9901-28fb66b0957a.png)
+
+You'll be redirected to a webpage in your browser
+
+![image](https://user-images.githubusercontent.com/22425782/75009489-d0a20100-54a0-11ea-868d-073d4ac51552.png)
+
+Here you can select the baker of your choice, based on their 'Efficiency' in last 6 months and 'Expected Real Yield' in the last 10 cycles, among other factors.
+
+![image](https://user-images.githubusercontent.com/22425782/75009595-152d9c80-54a1-11ea-942a-2ad3b8711c6e.png)
+
+5. Once you have chosen your baker/delegate, you can copy their address
+
+![image](https://user-images.githubusercontent.com/22425782/75009872-bddbfc00-54a1-11ea-935a-ab768e93d266.png)
+
+And paste it in the 'Address to Delegate to:' field in the 'Set Delegation' section in the Desktop App
+
+![image](https://user-images.githubusercontent.com/22425782/75010139-6722f200-54a2-11ea-8f74-6b03e9184c96.png)
+
+Then click on 'Set' button, to confirm your delegation/stake
+
+![image](https://user-images.githubusercontent.com/22425782/75010251-b79a4f80-54a2-11ea-90fa-ad43412c9078.png)
+
+Now, to verify your delegation on the Tezos blockchain, you can go [here](https://tzstats.com/), and enter your wallet address in the field at the top. Then on the page that opens, click on the 'Other' tab at the bottom, to see a delegation transaction
+
+![image](https://user-images.githubusercontent.com/22425782/75010393-034cf900-54a3-11ea-81b0-5f17646b5606.png)
+
+6. You'll receive your first staking rewards, directly inside your address, after approx. 2 months from the day you stake. Subsequent payments will be made in approx. every 20 days <br />
+Do note the following: 
+    - _Your entire XTZ balance will be delegated to the address you select. The complete amount will still stay in your wallet, and you are free to use it for other purposes. But you will receive the reward, depending upon the amount of XTZ that stays in your wallet, after you have delegated._
+    - _In case you want to undelegate/unstake, you can send the entire XTZ to some other address that hasn't delegated yet._
+
+7. You can also transfer your XTZ to another address
+
+![image](https://user-images.githubusercontent.com/22425782/75011159-e31e3980-54a4-11ea-9c8a-4f65ba325366.png)
+
+![image](https://user-images.githubusercontent.com/22425782/75011172-ed403800-54a4-11ea-837d-0a556f912749.png)
+<br />
+<br />
+<br />
+<br />
 
 ## Staking Livepeer Tokens (LPT)
-0. After opening the desktop app, make sure you have created/imported a Tezos wallet. If not, have a look [here](https://github.com/WandXDapp/desktop_app/wiki/Create-Wallet#creating-a-tezos-wallet-address). Now  select the Main Etheruem network, by hovering on the top of the desktop app and clicking on Network > ETH > MAINNET. 
+0. After opening the desktop app, make sure you have created/imported an Ethereum wallet. If not, have a look [here](https://github.com/WandXDapp/desktop_app/wiki/Create-Wallet#creating-an-ethereum-wallet-address). Now  select the Main Etheruem network, by hovering on the top of the desktop app and clicking on Network > ETH > MAINNET. 
 
 ![image](https://user-images.githubusercontent.com/22425782/74906383-e519c700-53d6-11ea-98cb-b6991b3176c7.png)
 
