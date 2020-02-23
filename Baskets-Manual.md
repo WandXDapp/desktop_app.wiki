@@ -34,29 +34,99 @@ Only depositing is not enough, you must also authorize the WXETH contract some W
 
 5. After authorization, go to 'Create Token Baskets' tab. Enter the name you'd like to give to your basket, select the tokens from the dropdown, you wish to have in your basket. **Even if you do not own the tokens you wish to have in your basket, you would be allowed to buy them using your ETH, before creating the basket.**
 
-![image](https://user-images.githubusercontent.com/22425782/75023605-1ae5ab00-54be-11ea-86ac-091c8d88aa00.png)
+![image](https://user-images.githubusercontent.com/22425782/75111094-32f33100-565c-11ea-86f3-a91ed0871cc8.png)
 
 Now enter the quantities of these tokens that you want in your basket. You can check the 'Current Price (ETH)' of the tokens carefully, before entering the amounts. The price being shown, is for 1 token. Also enter the 'Selling Price in WXETH' that you want for your basket. This means, when someone else buys your basket, you'll be receiving this amount in WXETH. You can refer to 'Total Basket Value', to get the base value of your basket, found by summing token price * quantity for all the tokens, to decide the selling price for your basket. Then click on 'Create Basket with Trade', indicating that you'll first trade/buy the tokens you don't own, and then create a basket.
 
-![image](https://user-images.githubusercontent.com/22425782/75024718-ebd03900-54bf-11ea-8fa1-2a439d6d6686.png)
+![image](https://user-images.githubusercontent.com/22425782/75111104-43a3a700-565c-11ea-84b5-da31e02f20b8.png)
 
 On the next popup, click on 'YES' if you wish to create the basket, immediately after the trade. And click on 'NO', if you only wish to trade now, and create a basket some time later. Either way, you'll be trading/buying the tokens first.
 
-![image](https://user-images.githubusercontent.com/22425782/75025399-238bb080-54c1-11ea-9e79-ae1e853272d1.png)
+![image](https://user-images.githubusercontent.com/22425782/75111112-528a5980-565c-11ea-8714-84ec51f8713d.png)
 
 6. I clicked on 'YES'. On the following popup, you'll see the default quantities of tokens, same as the ones you entered before. You can _increase_ their amounts for trade, but _not_ decrease them, as then you won't be able to create your basket.
 
-![image](https://user-images.githubusercontent.com/22425782/75025891-fb508180-54c1-11ea-852e-272953a1ec1f.png)
+![image](https://user-images.githubusercontent.com/22425782/75111125-61710c00-565c-11ea-8a6d-fa420885a4dd.png)
 
-Then click on 'Check Trade Rates', to get all possible offers for tokens, from Kyber, Bancor and Uniswap Exchanges.
+Then click on 'Check Trade Rates', to get all possible offers for tokens, from Kyber, Bancor and Uniswap Exchanges. In this case, 'AIX' was only available on Bancor, so we only have 1 offer for it.
 
-![image](https://user-images.githubusercontent.com/22425782/75026039-436fa400-54c2-11ea-9ecc-4c1e3ae58d05.png)
+![image](https://user-images.githubusercontent.com/22425782/75111144-882f4280-565c-11ea-9fd3-4ae59014fecf.png)
 
-As you can see above, I have 2 offers for DICE, and 1 offer for HOT. Now click on 'Prepare Best Trade', to automatically select the exchange that provides your tokens, for the amounts you specified, at the **cheapest price**. <br />
+Now click on 'Prepare Best Trade', to automatically select the exchange that provides your tokens, for the amounts you specified, at the **cheapest price**. (no comparison between exchanges required, as we only have a single offer in this case)<br />
+
+![image](https://user-images.githubusercontent.com/22425782/75111169-a5fca780-565c-11ea-9bc7-449996228aa4.png)
 
 Now click on 'Confirm Best Trade', to get your tokens bought, and basket creation process initiated. <br />
 
-7. Now, in a span of about 1 min, if you close the Desktop App after clicking the 'Create Basket with Trade' or 'Create Basket' button, when you come back to the app, you will see under the 'My Token Baskets' tab's 'Pending' section, your basket has been listed, with its status as 'Pending'. For technical reasons, your basket ceation process had to be paused. You can easily resume the creation process by clicking on the 'Resume' button. Now again if you close the d-app anytime from 
+![image](https://user-images.githubusercontent.com/22425782/75111175-b90f7780-565c-11ea-86fb-2c2aa55f7378.png)
+
+Please take a careful note of the following (the notifications in the background on the right side in the image above) <br />
+  - _DO NOT MAKE ANY TRANSACTIONS USING YOUR ADDRESS (with which you initiated basket creation), UNTIL YOUR BASKET GETS PUBLISHED TO THE BLOCKCHAIN. OTHERWISE IT MAY NOT GET PUBLISHED AT ALL._
+
+7. Now, in a span of about 5 min, if you close the Desktop App after clicking the 'Confirm Best Trade' or 'Create Basket' button, when you come back to the app, you will see under the 'My Token Baskets' tab's 'Pending' section, your basket has been listed, with its status as 'Pending'. <br />
+For technical reasons, your basket creation process had to be paused. _Do note the notification in the image below._ You can easily resume the creation process by clicking on the 'Resume' button. (Though it is advised for now, to wait for at least 4-5 min after initiating basket creation before you close the desktop app)<br />
+_Note: If on clicking the 'Resume' button, it does not disappear, refresh the app and try again, until it disappears on clicking and shows the status as 'Processing'_
+
+![image](https://user-images.githubusercontent.com/22425782/75111202-2e7b4800-565d-11ea-8e81-ad55bbb40d44.png)
+
+![image](https://user-images.githubusercontent.com/22425782/75110713-79925c80-5657-11ea-9fef-bb6b414da1b8.png)
+
+Now again if you close the d-app (desktop-app) anytime from now on, whenever you come back, you'll either see it under 'Pending' section as 'Processing' 
+
+![image](https://user-images.githubusercontent.com/22425782/75111211-48b52600-565d-11ea-9506-6c8ca051e916.png)
+
+OR, under 'Active' section with the option to 'Liquidate'. This confirms that your basket is now published on the Ethereum blockchain and others can view as well as buy it.
+
+![image](https://user-images.githubusercontent.com/22425782/75111769-861cb200-5663-11ea-909c-548e8c7c8628.png)
+
+8. You also have the option to go to 'Token Baskets' tab, and have a look at all the baskets you can buy
+
+![image](https://user-images.githubusercontent.com/22425782/75112198-8159fd00-5667-11ea-8cc0-31eea784bba7.png)
+
+You may click on the box on the top-left corner of the basket as shown above, to view the basket details
+
+![image](https://user-images.githubusercontent.com/22425782/75112227-c0884e00-5667-11ea-9d3e-8ee2ae3d9f26.png)
+
+Scroll down a bit, to be able to 'Buy' it
+
+![image](https://user-images.githubusercontent.com/22425782/75112251-eb72a200-5667-11ea-8cfb-b2c04576d3a5.png)
+
+![image](https://user-images.githubusercontent.com/22425782/75112283-545a1a00-5668-11ea-933e-eb51d61fdb1b.png)
+
+As the message in the image above says, go to 'My Token Baskets > Active' section to take a look at your newly bought basket
+
+![image](https://user-images.githubusercontent.com/22425782/75112309-9aaf7900-5668-11ea-8e76-fdd445d1ebba.png)
+
+9. Now, if you want the tokens in your basket, to be transferred to your ETH address, click on 'Liquidate' button. Then, a popup will follow. Click on 'Liquidate' here as well to get those tokens inside your address <br />
+_Note: You can only liquidate baskets that you own. Hence you need to first buy the basket that you haven't created or do not own, so as to have the tokens of that basket inside your ETH address._
+
+![image](https://user-images.githubusercontent.com/22425782/75112380-48228c80-5669-11ea-97a2-9911ab0ddd04.png)
+
+![image](https://user-images.githubusercontent.com/22425782/75112381-4b1d7d00-5669-11ea-9011-bccaa346430c.png)
+
+![image](https://user-images.githubusercontent.com/22425782/75113156-347b2400-5671-11ea-9e5b-8f25279c4b66.png)
+
+10. To verify your new tokens in your address, head over to the 'Wallet' tab, and check out your new tokens at the bottom-half <br />
+The amount of my AIX increased from 0 to 2,
+
+![image](https://user-images.githubusercontent.com/22425782/75113230-f3374400-5671-11ea-8d15-ba6a14480d1c.png)
+
+and WAND from 5 to 7
+
+![image](https://user-images.githubusercontent.com/22425782/75113233-f6323480-5671-11ea-9450-783539a3e20d.png)
+
+So, that's how you create, buy and liquidate a basket on WandX.
+
+
+
+
+
+
+
+
+
+
+
 
 
 
