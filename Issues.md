@@ -6,3 +6,4 @@
 4. If the user 5 ABC tokens, out of which he has pledged 3 tokens for a basket. Now if he spends 4 ABCs elsewhere, he's left with only 1 ABC, and the server code expects 3 ABCs. Hence the txn will fail, and the basket-creation will be halted. The only way out is to create another basket with apt number of tokens in wallet.
 5. Sometimes Bancor, Kyber, Uniswap APIs throw error for particular tokens at particular points of time, due to which the trade cannot be completed. These need to be handled.
 6. Handling the case for insufficient balance in user's wallet, to be able to create a basket.
+7. Resuming the process of basket creation is not very smooth. Sometimes (though rare), the basket creation may not be resumed at all. Hence, it is advised to wait for at least 4-5 min after initiating basket creation for now, before you close the desktop app.
