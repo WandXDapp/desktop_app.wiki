@@ -64,12 +64,13 @@ Please take a careful note of the following (the notifications in the background
   - _DO NOT MAKE ANY TRANSACTIONS USING YOUR ADDRESS (with which you initiated basket creation), UNTIL YOUR BASKET GETS PUBLISHED TO THE BLOCKCHAIN. OTHERWISE IT MAY NOT GET PUBLISHED AT ALL._
 
 7. Now, in a span of about 5 min, if you close the Desktop App after clicking the 'Confirm Best Trade' or 'Create Basket' button, when you come back to the app, you will see under the 'My Token Baskets' tab's 'Pending' section, your basket has been listed, with its status as 'Pending'. <br />
-For technical reasons, your basket creation process had to be paused. _Do note the notification in the image below._ You can easily resume the creation process by clicking on the 'Resume' button. (Though it is advised for now, to wait for at least 4-5 min after initiating basket creation before you close the desktop app)<br />
-_Note: If on clicking the 'Resume' button, it does not disappear, refresh the app and try again, until it disappears on clicking and shows the status as 'Processing'_
+For technical reasons, your basket creation process had to be paused. _Do note the notification in the image below._ You can easily resume the creation process by clicking on the 'Resume' button.
 
 ![image](https://user-images.githubusercontent.com/22425782/75111202-2e7b4800-565d-11ea-8e81-ad55bbb40d44.png)
 
-![image](https://user-images.githubusercontent.com/22425782/75110713-79925c80-5657-11ea-9fef-bb6b414da1b8.png)
+_**NOTE**: PLEASE WAIT AND DO NOT SWITCH TO ANY OTHER TAB UNTIL YOU ARE REDIRECTED BACK TO 'MY TOKEN BASKETS' TAB, TO COMPLETE THE BASKET RESUME_
+
+![image](https://user-images.githubusercontent.com/22425782/75215359-719cfe80-57b6-11ea-8962-f8bbe15c8db2.png)
 
 Now again if you close the d-app (desktop-app) anytime from now on, whenever you come back, you'll either see it under 'Pending' section as 'Processing' 
 
