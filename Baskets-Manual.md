@@ -74,53 +74,68 @@ You may click anywhere on the row as shown below, to view the basket details.
 
 ![Screenshot 9](https://user-images.githubusercontent.com/20437319/76613108-7fd37480-6543-11ea-8a24-254f9834f46f.png)
 
-_**NOTE**: PLEASE WAIT AND DO NOT SWITCH TO ANY OTHER TAB UNTIL YOU ARE REDIRECTED BACK TO 'MY TOKEN BASKETS' TAB, TO COMPLETE THE BASKET RESUME_
+_**NOTE**: PLEASE WAIT AND DO NOT CLOSE THE DESKTOP APPLICATION UNTIL THE LOADER STOPS ON APPLICATION. 
 
-![image](https://user-images.githubusercontent.com/22425782/75215359-719cfe80-57b6-11ea-8962-f8bbe15c8db2.png)
+![Screenshot 11](https://user-images.githubusercontent.com/20437319/76616554-43574700-654a-11ea-8da0-e20d557586ed.png)
 
 Now again if you close the d-app (desktop-app) anytime from now on, whenever you come back, you'll either see it under 'Pending' section as 'Processing' 
 
-![image](https://user-images.githubusercontent.com/22425782/75111211-48b52600-565d-11ea-9506-6c8ca051e916.png)
+![Screenshot 12](https://user-images.githubusercontent.com/20437319/76616675-8fa28700-654a-11ea-9e75-83ae8223f630.png)
 
 OR, under 'Active' section with the option to 'Liquidate'. This confirms that your basket is now published on the Ethereum blockchain and others can view as well as buy it.
 
-![image](https://user-images.githubusercontent.com/22425782/75111769-861cb200-5663-11ea-909c-548e8c7c8628.png)
+![Screenshot 14](https://user-images.githubusercontent.com/20437319/76616753-ba8cdb00-654a-11ea-89d9-38e9068f4a91.png)
 
 8. You also have the option to go to 'Token Baskets' tab, and have a look at all the baskets you can buy
 
-![image](https://user-images.githubusercontent.com/22425782/75112198-8159fd00-5667-11ea-8cc0-31eea784bba7.png)
+![Screenshot 15](https://user-images.githubusercontent.com/20437319/76616873-0475c100-654b-11ea-8292-6f9a599542df.png)
 
-You may click on the box on the top-left corner of the basket as shown above, to view the basket details
+![Screenshot 17](https://user-images.githubusercontent.com/20437319/76617240-e65c9080-654b-11ea-9346-55020e3fd64b.png)
 
-![image](https://user-images.githubusercontent.com/22425782/75112227-c0884e00-5667-11ea-9d3e-8ee2ae3d9f26.png)
+You may click on the basket name box or token detail box of the basket as shown above, to view the basket details
+
+![Screenshot 16](https://user-images.githubusercontent.com/20437319/76617700-dd1ff380-654c-11ea-8526-562bc0da9dd3.png)
 
 Scroll down a bit, to be able to 'Buy' it
 
-![image](https://user-images.githubusercontent.com/22425782/75112251-eb72a200-5667-11ea-8cfb-b2c04576d3a5.png)
+![Screenshot 29](https://user-images.githubusercontent.com/20437319/76617841-23755280-654d-11ea-94ce-5e96a1f2165d.png)
 
-![image](https://user-images.githubusercontent.com/22425782/75112283-545a1a00-5668-11ea-933e-eb51d61fdb1b.png)
+As well as the basket can be buy by clicking the buy button which is shown in the image below.
+
+![Screenshot 18](https://user-images.githubusercontent.com/20437319/76618280-36d4ed80-654e-11ea-91ff-f04946c229cd.png)
+
+![Screenshot 19](https://user-images.githubusercontent.com/20437319/76618313-4eac7180-654e-11ea-8007-d72616598385.png)
+
+![Screenshot 21](https://user-images.githubusercontent.com/20437319/76618378-77346b80-654e-11ea-8230-4ad6d21b01f3.png)
 
 As the message in the image above says, go to 'My Token Baskets > Active' section to take a look at your newly bought basket
 
-![image](https://user-images.githubusercontent.com/22425782/75112309-9aaf7900-5668-11ea-8e76-fdd445d1ebba.png)
+![Screenshot 24](https://user-images.githubusercontent.com/20437319/76618477-a64add00-654e-11ea-8d82-87d137d4b2ee.png)
+
+You may click anywhere on the row as shown below, to view the basket details and you can Click on 'Liquidate' here to get those tokens inside your address.
+
+![Screenshot 22](https://user-images.githubusercontent.com/20437319/76618726-4274e400-654f-11ea-9ed4-7a2c9497ae9a.png)
+
+![Screenshot 23](https://user-images.githubusercontent.com/20437319/76618755-53255a00-654f-11ea-9ca0-937cd7a5fec9.png)
 
 9. Now, if you want the tokens in your basket, to be transferred to your ETH address, click on 'Liquidate' button. Then, a popup will follow. Click on 'Liquidate' here as well to get those tokens inside your address <br />
 _Note: You can only liquidate baskets that you own. Hence you need to first buy the basket that you haven't created or do not own, so as to have the tokens of that basket inside your ETH address._
 
-![image](https://user-images.githubusercontent.com/22425782/75112380-48228c80-5669-11ea-97a2-9911ab0ddd04.png)
+![Screenshot 24](https://user-images.githubusercontent.com/20437319/76619222-5ff67d80-6550-11ea-80ff-ab982b4e9d98.png)
 
-![image](https://user-images.githubusercontent.com/22425782/75112381-4b1d7d00-5669-11ea-9011-bccaa346430c.png)
+![Screenshot 25](https://user-images.githubusercontent.com/20437319/76619274-78ff2e80-6550-11ea-87d5-cb006e740db2.png)
 
-![image](https://user-images.githubusercontent.com/22425782/75113156-347b2400-5671-11ea-9e5b-8f25279c4b66.png)
+![Screenshot 27](https://user-images.githubusercontent.com/20437319/76619305-86b4b400-6550-11ea-8192-f9797695648a.png)
+
 
 10. To verify your new tokens in your address, head over to the 'Wallet' tab, and check out your new tokens at the bottom-half <br />
-The amount of my AIX increased from 0 to 2,
+The amount of my POWR increased from 0.02 to 1.02,
 
-![image](https://user-images.githubusercontent.com/22425782/75113230-f3374400-5671-11ea-8d15-ba6a14480d1c.png)
+![Screenshot 30](https://user-images.githubusercontent.com/20437319/76619653-61747580-6551-11ea-861f-7d0689d18f53.png)
 
-and WAND from 5 to 7
+and ZRX from 0 to 0.01
 
-![image](https://user-images.githubusercontent.com/22425782/75113233-f6323480-5671-11ea-9450-783539a3e20d.png)
+![Screenshot 31](https://user-images.githubusercontent.com/20437319/76619695-7b15bd00-6551-11ea-8370-4d6bd5c8a4ff.png)
 
 So, that's how you create, buy and liquidate a basket on WandX.
 
