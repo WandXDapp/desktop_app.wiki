@@ -66,7 +66,13 @@ Please take a careful note of the following (the notifications in the background
 7. Now, in a span of about 5 min, if you close the Desktop App after clicking the 'Confirm Best Trade' or 'Create Basket' button, when you come back to the app, you will see under the 'My Token Baskets' tab's 'Pending' section, your basket has been listed, with its status as 'Pending'. <br />
 For technical reasons, your basket creation process had to be paused. _Do note the notification in the image below._ You can easily resume the creation process by clicking on the 'Resume' button.
 
-![image](https://user-images.githubusercontent.com/22425782/75111202-2e7b4800-565d-11ea-8e81-ad55bbb40d44.png)
+![Screenshot 10](https://user-images.githubusercontent.com/20437319/76612979-50246c80-6543-11ea-9b7f-ce7190b17eac.png)
+
+You may click anywhere on the row as shown below, to view the basket details.
+
+![Screenshot 8](https://user-images.githubusercontent.com/20437319/76613065-6c280e00-6543-11ea-9794-1e670d8bea10.png)
+
+![Screenshot 9](https://user-images.githubusercontent.com/20437319/76613108-7fd37480-6543-11ea-8a24-254f9834f46f.png)
 
 _**NOTE**: PLEASE WAIT AND DO NOT SWITCH TO ANY OTHER TAB UNTIL YOU ARE REDIRECTED BACK TO 'MY TOKEN BASKETS' TAB, TO COMPLETE THE BASKET RESUME_
 
