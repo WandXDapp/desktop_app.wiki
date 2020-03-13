@@ -34,31 +34,31 @@ Only depositing is not enough, you must also authorize the WXETH contract some W
 
 5. After authorization, go to 'Create Token Baskets' tab. Enter the name you'd like to give to your basket, select the tokens from the dropdown, you wish to have in your basket. **Even if you do not own the tokens you wish to have in your basket, you would be allowed to buy them using your ETH, before creating the basket.**
 
-![image](https://user-images.githubusercontent.com/22425782/75111094-32f33100-565c-11ea-86f3-a91ed0871cc8.png)
+![Screenshot 1](https://user-images.githubusercontent.com/20437319/76611115-fff7db00-653f-11ea-8385-a7ea597376f9.png)
 
 Now enter the quantities of these tokens that you want in your basket. You can check the 'Current Price (ETH)' of the tokens carefully, before entering the amounts. The price being shown, is for 1 token. Also enter the 'Selling Price in WXETH' that you want for your basket. This means, when someone else buys your basket, you'll be receiving this amount in WXETH. You can refer to 'Total Basket Value', to get the base value of your basket, found by summing token price * quantity for all the tokens, to decide the selling price for your basket. Then click on 'Create Basket with Trade', indicating that you'll first trade/buy the tokens you don't own, and then create a basket.
 
-![image](https://user-images.githubusercontent.com/22425782/75111104-43a3a700-565c-11ea-84b5-da31e02f20b8.png)
+![Screenshot 2](https://user-images.githubusercontent.com/20437319/76611301-4ea57500-6540-11ea-8fd1-35abf41562f0.png)
 
 On the next popup, click on 'YES' if you wish to create the basket, immediately after the trade. And click on 'NO', if you only wish to trade now, and create a basket some time later. Either way, you'll be trading/buying the tokens first.
 
-![image](https://user-images.githubusercontent.com/22425782/75111112-528a5980-565c-11ea-8714-84ec51f8713d.png)
+![Screenshot 3](https://user-images.githubusercontent.com/20437319/76611442-83b1c780-6540-11ea-8973-85b23b5fc083.png)
 
 6. I clicked on 'YES'. On the following popup, you'll see the default quantities of tokens, same as the ones you entered before. You can _increase_ their amounts for trade, but _not_ decrease them, as then you won't be able to create your basket.
 
-![image](https://user-images.githubusercontent.com/22425782/75111125-61710c00-565c-11ea-8a6d-fa420885a4dd.png)
+![Screenshot  4](https://user-images.githubusercontent.com/20437319/76611546-b2c83900-6540-11ea-88f0-d229de40dbfc.png)
 
 Then click on 'Check Trade Rates', to get all possible offers for tokens, from Kyber, Bancor and Uniswap Exchanges. In this case, 'AIX' was only available on Bancor, so we only have 1 offer for it.
 
-![image](https://user-images.githubusercontent.com/22425782/75111144-882f4280-565c-11ea-9fd3-4ae59014fecf.png)
+![Screenshot 5](https://user-images.githubusercontent.com/20437319/76611605-cecbda80-6540-11ea-8518-5b41accf8b89.png)
 
 Now click on 'Prepare Best Trade', to automatically select the exchange that provides your tokens, for the amounts you specified, at the **cheapest price**. (no comparison between exchanges required, as we only have a single offer in this case)<br />
 
-![image](https://user-images.githubusercontent.com/22425782/75111169-a5fca780-565c-11ea-9bc7-449996228aa4.png)
+![Screenshot 6](https://user-images.githubusercontent.com/20437319/76611665-e73bf500-6540-11ea-9438-72582444ab81.png)
 
 Now click on 'Confirm Best Trade', to get your tokens bought, and basket creation process initiated. <br />
 
-![image](https://user-images.githubusercontent.com/22425782/75111175-b90f7780-565c-11ea-86fb-2c2aa55f7378.png)
+![Screenshot 7](https://user-images.githubusercontent.com/20437319/76611782-0cc8fe80-6541-11ea-8662-8cd7594d000d.png)
 
 Please take a careful note of the following (the notifications in the background on the right side in the image above) <br />
   - _DO NOT MAKE ANY TRANSACTIONS USING YOUR ADDRESS (with which you initiated basket creation), UNTIL YOUR BASKET GETS PUBLISHED TO THE BLOCKCHAIN. OTHERWISE IT MAY NOT GET PUBLISHED AT ALL._
