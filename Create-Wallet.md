@@ -1,6 +1,12 @@
 # Create Wallet
+
+_A [short video](https://youtu.be/-axxnWlXYvw) demonstrating Ethereum, Tezos wallet creation on WandX_
+
+Step by step guide:
+
 * ### [Ethereum (ETH) wallet](https://github.com/WandXDapp/desktop_app/wiki/Create-Wallet#creating-an-ethereum-wallet-address)
 * ### [Tezos (XTZ) wallet](https://github.com/WandXDapp/desktop_app/wiki/Create-Wallet#creating-a-tezos-wallet-address)
+
 
 ## Creating an Ethereum wallet (address)
 
