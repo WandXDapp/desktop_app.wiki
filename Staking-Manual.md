@@ -5,7 +5,7 @@
 
 ## Staking Tezos (XTZ) Tokens
 
-_A [short video](https://youtu.be/_W_KxKTbBUM) demonstrating Livepeer Staking on WandX_
+_A [short video](https://youtu.be/_W_KxKTbBUM) demonstrating Tezos Staking on WandX_
 
 Step by step guide:
 
