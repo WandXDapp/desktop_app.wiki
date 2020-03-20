@@ -4,6 +4,11 @@
 
 
 ## Staking Tezos (XTZ) Tokens
+
+_A [short video](https://youtu.be/_W_KxKTbBUM) demonstrating Livepeer Staking on WandX_
+
+Step by step guide:
+
 0. After opening the desktop app, make sure you have created/imported a Tezos wallet. If not, have a look [here](https://github.com/WandXDapp/desktop_app/wiki/Create-Wallet#creating-a-tezos-wallet-address). 
 
 1. Now click on the logo with 3 small horizontal lines, on the upper-left side of the screen, to find the 'Staking' section at the second last. Head over to it.
@@ -62,6 +67,11 @@ Do note the following:
 <br />
 
 ## Staking Livepeer Tokens (LPT)
+
+_A [short video](https://youtu.be/BYdjagCkAEc) demonstrating Livepeer Staking on WandX_
+
+Step by step guide:
+
 0. After opening the desktop app, make sure you have created/imported an Ethereum wallet. If not, have a look [here](https://github.com/WandXDapp/desktop_app/wiki/Create-Wallet#creating-an-ethereum-wallet-address). Now  select the Main Etheruem network, by hovering on the top of the desktop app and clicking on Network > ETH > MAINNET. 
 
 ![image](https://user-images.githubusercontent.com/22425782/74906383-e519c700-53d6-11ea-98cb-b6991b3176c7.png)
