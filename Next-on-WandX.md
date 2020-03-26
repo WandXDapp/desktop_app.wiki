@@ -2,4 +2,4 @@
 
 * Allowing users to lend their crypto and earn interest, using the Lendroid protocol.
 * Giving users the pleasure of making txns, _**without any**_ gas fees, using meta-txns.
-* Enabling users to resell the baskets they've bought.
+* Enabling users to _resell_ the baskets they've bought.
