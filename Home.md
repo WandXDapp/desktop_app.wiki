@@ -8,4 +8,4 @@
 
 ## [Issues](https://github.com/WandXDapp/desktop_app/wiki/Issues)
 
-##[What's Next](https://github.com/WandXDapp/desktop_app/wiki/What's-Next%3F)
+## [Next on WandX](https://github.com/WandXDapp/desktop_app/wiki/Next-on-WandX)
