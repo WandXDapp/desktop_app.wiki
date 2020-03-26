@@ -6,5 +6,6 @@
     - [Staking Manual](https://github.com/WandXDapp/desktop_app/wiki/Staking-Manual)
     - [Baskets Manual](https://github.com/WandXDapp/desktop_app/wiki/Baskets-Manual)
   - ### [Issues](https://github.com/WandXDapp/desktop_app/wiki/Issues)
+  - ### [Next on WandX](https://github.com/WandXDapp/desktop_app/wiki/Next-on-WandX)
 
   
