@@ -7,3 +7,5 @@
   - [Baskets Manual](https://github.com/WandXDapp/desktop_app/wiki/Baskets-Manual)
 
 ## [Issues](https://github.com/WandXDapp/desktop_app/wiki/Issues)
+
+##[What's Next](https://github.com/WandXDapp/desktop_app/wiki/What's-Next%3F)
