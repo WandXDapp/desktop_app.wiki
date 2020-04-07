@@ -4,7 +4,7 @@ _A [short video](https://youtu.be/U09JQWTmEjI) demonstrating Baskets on WandX_
 
 Step by step guide:
 
-0. After opening the desktop app, make sure you have created/imported an Ethereum wallet. If not, have a look [here](https://github.com/WandXDapp/desktop_app/wiki/Create-Wallet#creating-an-ethereum-wallet-address). Now  select the Main Etheruem network, by hovering on the top of the desktop app and clicking on Network > ETH > MAINNET. 
+0. After opening the desktop app and [logging in](https://github.com/WandXDapp/desktop_app/wiki/Login---SignUp), make sure you have created/imported an Ethereum wallet. If not, have a look [here](https://github.com/WandXDapp/desktop_app/wiki/Create-Wallet#creating-an-ethereum-wallet-address). Now  select the Main Etheruem network, by hovering on the top of the desktop app and clicking on Network > ETH > MAINNET. 
 
 ![image](https://user-images.githubusercontent.com/22425782/74906383-e519c700-53d6-11ea-98cb-b6991b3176c7.png)
 
