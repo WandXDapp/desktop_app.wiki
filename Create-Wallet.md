@@ -10,7 +10,7 @@ Step by step guide:
 
 ## Creating an Ethereum wallet (address)
 
-0. Open the desktop app and first select the network you want to deal with by hovering on the top of the desktop app and clicking on Network > ETH. Choose 'MAINNET' for Main Ethereum Network and 'TESTNET' for Ropsten Test Network.
+0. Open the desktop app, [login](https://github.com/WandXDapp/desktop_app/wiki/Login---SignUp), and select the network you want to deal with by hovering on the top of the desktop app and clicking on Network > ETH. Choose 'MAINNET' for Main Ethereum Network and 'TESTNET' for Ropsten Test Network.
 
 ![image](https://user-images.githubusercontent.com/22425782/74906383-e519c700-53d6-11ea-98cb-b6991b3176c7.png)
 
