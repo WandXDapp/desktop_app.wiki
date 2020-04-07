@@ -2,7 +2,7 @@ _A [short video](https://youtu.be/01KsipmyF3k) demonstrating trading on WandX_
 
 Step by step guide:
 
-0. On opening the desktop app, first select the Main Etheruem network, by hovering on the top of the desktop app and clicking on Network > ETH > MAINNET. 
+0. On opening the desktop app, after [logging in](https://github.com/WandXDapp/desktop_app/wiki/Login---SignUp), select the Main Etheruem network, by hovering on the top of the desktop app and clicking on Network > ETH > MAINNET. 
 
 ![image](https://user-images.githubusercontent.com/22425782/74906383-e519c700-53d6-11ea-98cb-b6991b3176c7.png)
 
