@@ -9,7 +9,7 @@ _A [short video](https://youtu.be/_W_KxKTbBUM) demonstrating Tezos Staking on Wa
 
 Step by step guide:
 
-0. After opening the desktop app, make sure you have created/imported a Tezos wallet. If not, have a look [here](https://github.com/WandXDapp/desktop_app/wiki/Create-Wallet#creating-a-tezos-wallet-address). 
+0. After opening the desktop app and [logging in](https://github.com/WandXDapp/desktop_app/wiki/Login---SignUp), make sure you have created/imported a Tezos wallet. If not, have a look [here](https://github.com/WandXDapp/desktop_app/wiki/Create-Wallet#creating-a-tezos-wallet-address). 
 
 1. Now click on the logo with 3 small horizontal lines, on the upper-left side of the screen, to find the 'Staking' section at the second last. Head over to it.
 
