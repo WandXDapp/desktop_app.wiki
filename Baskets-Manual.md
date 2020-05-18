@@ -143,6 +143,25 @@ and ZRX from 0 to 0.01
 
 So, that's how you create, buy and liquidate a basket on WandX.
 
+### Latest Release Update
+
+You can now track the status of each transaction in the basket creation lifecycle, and retry failed ones.
+
+#### Txn Status Legend
+1. unsent: not yet sent to the blockchain
+2. sent: sent to the blockchain and is being processed
+3. confirmed: execution completed
+4. processing: basket contract is created and tokens are being transferred to the basket contract.
+
+You can retry failed transactions in 4 types of errors:
+1. nonceTooLow: when you've performed another txn with the ETH address from which basket creation is initiated. Retrying does not cost extra gas fees.
+2. replacementTxnUnderpriced:  when you've performed another txn with the ETH address from which basket creation is initiated, with a higher gas price than this txn. Retrying does not cost extra gas fees.
+3. insuffETH: when you do not have sufficient ETH amount in your address to perform the txn. Retry after topping up your address with enough ETH.
+4. EVMRevert: you've already lost the gas fees in this failed txn. When you retry, you'll have to repay the gas fees for the txn to be successful. Do note that you may lose the same amount of gas fees if it reverts again, hence be very cautious in retrying these txns. Hence it's recommended to retry only after at least 2 hours.
+
+![WhatsApp Image 2020-05-11 at 3 02 39 PM](https://user-images.githubusercontent.com/22425782/82180730-c4daa500-98fe-11ea-9bf2-7de26f0359b2.jpeg)
+
+
 
 
 
